@@ -4,3 +4,12 @@ Planejamento do projeto e como iríamos criar as sequências de telas e seus mod
 
 ### Dia 09/09/2025:
 Lista das classes realizadas pelo Renan, onde tivemos ao total 6 classes criadas assim permitindo a criação das telas.
+
+###CASO DE USO - Solicita Afiliação:
+
+![CasoUso-Solicita-Afiliação](https://github.com/user-attachments/assets/22a3a6d7-3c99-48f5-9e51-9fce25cedaf9)
+
+
+###CASO DE USO - Aprova Afiliação:
+
+![CasoUso-Aprova-Afiliação](https://github.com/user-attachments/assets/c319f0e2-98bc-461e-9ca0-bd17cb2c8fb7)
