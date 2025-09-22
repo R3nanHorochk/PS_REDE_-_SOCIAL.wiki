@@ -15,3 +15,7 @@ Protótipos dos Casos de uso feito por Alef, seguindo de acordo com o especifica
 ## CASO DE USO - Aprova Afiliação:
 
 ![CasoUso-Aprova-Afiliação](https://github.com/user-attachments/assets/c319f0e2-98bc-461e-9ca0-bd17cb2c8fb7)
+
+
+## Diagrama de classe de domínio que consolida a visão dos dois cenários de caso de uso: 
+<img width="1143" height="634" alt="Capturar" src="https://github.com/user-attachments/assets/83f29346-4705-4488-b831-4e5b9a024c2a" />
