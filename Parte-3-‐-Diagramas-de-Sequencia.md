@@ -1,4 +1,4 @@
-# ATIVIDADE PARTE 2 PRJ2
+# ATIVIDADE PARTE N2 PRJ2
 # Diagrama de sequência para o Caso de Uso 1: Solicitar Afiliação
 ![Imagem do WhatsApp de 2025-10-25 à(s) 13 51 25_2b03f9ed](https://github.com/user-attachments/assets/176040c4-a643-4233-8098-8aa5d4dc4ec1)
 O diagrama de sequência representa o fluxo  entre os participantes do processo de Solicitação de Afiliação na plataforma Rede Mais Social. <br>
