@@ -1,6 +1,6 @@
 # ATIVIDADE PARTE N2 PRJ2
 # Diagrama de sequência para o Caso de Uso 1: Solicitar Afiliação
-![Imagem do WhatsApp de 2025-10-25 à(s) 13 51 25_2b03f9ed](https://github.com/user-attachments/assets/176040c4-a643-4233-8098-8aa5d4dc4ec1)
+![Template de Diagrama de Sequência UML (3)](https://github.com/user-attachments/assets/0e5943ca-0146-49cf-933e-793ba26a4783)
 O diagrama de sequência representa o fluxo  entre os participantes do processo de Solicitação de Afiliação na plataforma Rede Mais Social. <br>
 Data de finalização: 25/10/2025 <br>
 Autor: Renan
