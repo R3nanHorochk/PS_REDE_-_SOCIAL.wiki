@@ -11,7 +11,7 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 
 # 2) Modelo entidade relacionamento originado do Mapeamento de Objetos para o Modelo Relacional
 
-<img width="2326" height="1167" alt="MER_dominio" src="https://github.com/user-attachments/assets/b575fac9-90a9-4b48-9b1d-a6f7fedb8dd9" />
+<img width="1860" height="845" alt="image" src="https://github.com/user-attachments/assets/685ecea6-ee79-4ded-92f8-ac417fb29507" />
 
 
 # 3) Script de Construção do Banco de dados correspondente ao MER
