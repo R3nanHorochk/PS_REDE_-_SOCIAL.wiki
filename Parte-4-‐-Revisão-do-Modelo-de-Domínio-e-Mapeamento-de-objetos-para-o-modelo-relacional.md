@@ -14,6 +14,7 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 <img width="1860" height="845" alt="image" src="https://github.com/user-attachments/assets/685ecea6-ee79-4ded-92f8-ac417fb29507" />
 
 
+
 # 3) Script de Construção do Banco de dados correspondente ao MER
 ````
 /* Lógico_1: */
