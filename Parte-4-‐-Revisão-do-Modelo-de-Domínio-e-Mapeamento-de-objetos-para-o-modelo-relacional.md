@@ -8,6 +8,8 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 ## Caso uso 2: Aprova afiliação <br>
 <img width="1108" height="732" alt="image" src="https://github.com/user-attachments/assets/8300ae8b-b902-4416-8ed9-f055a1b4ecb2" />
 
+## Diagramas de ambos casos unidos: <br>
+![Fluxograma (1)](https://github.com/user-attachments/assets/c6e73d86-70b1-409f-a0e4-08dd9f71af3c)
 
 # 2) Modelo entidade relacionamento originado do Mapeamento de Objetos para o Modelo Relacional
 
@@ -16,6 +18,7 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 
 
 # 3) Script de Construção do Banco de dados correspondente ao MER
+````
 CREATE TABLE Entidade (
     idCand INT PRIMARY KEY,
     Entidade_TIPO INT
@@ -58,9 +61,12 @@ CREATE TABLE endereco (
 CREATE TABLE Email (
     idEmail INT,
     idCand INT,
+    idAfiliacao INT,
     email STRING,
     PRIMARY KEY (idCand, idEmail),
-    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE,
+    FOREIGN KEY (idAfiliacao) REFERENCES Entidade(idAfiliacao) ON DELETE CASCADE
+
 );
 
 CREATE TABLE AceiteTermo (
@@ -96,7 +102,7 @@ CREATE TABLE Afiliacao (
     idCand INT,
     idAceite INT,
     idTermo INT,
-    idEmail INT, -- 🔹 Novo campo: relacionamento com Email
+    idEmail INT, 
     FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE,
     FOREIGN KEY (idCand, idAceite) REFERENCES AceiteTermo(idCand, idAceite) ON DELETE CASCADE,
     FOREIGN KEY (idTermo) REFERENCES Termo(idTermo) ON DELETE CASCADE,
@@ -194,4 +200,6 @@ CREATE TABLE mensagem_notificacao (
 
 CREATE TABLE Recomendacoes ();
 CREATE TABLE RepresentanteRS ();
+
+
 
