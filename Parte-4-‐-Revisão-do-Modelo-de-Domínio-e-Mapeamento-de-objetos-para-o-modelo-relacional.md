@@ -16,7 +16,6 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 
 
 # 3) Script de Construção do Banco de dados correspondente ao MER
-````
 CREATE TABLE Entidade (
     idCand INT PRIMARY KEY,
     Entidade_TIPO INT
@@ -97,9 +96,11 @@ CREATE TABLE Afiliacao (
     idCand INT,
     idAceite INT,
     idTermo INT,
+    idEmail INT, -- 🔹 Novo campo: relacionamento com Email
     FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE,
     FOREIGN KEY (idCand, idAceite) REFERENCES AceiteTermo(idCand, idAceite) ON DELETE CASCADE,
-    FOREIGN KEY (idTermo) REFERENCES Termo(idTermo) ON DELETE CASCADE
+    FOREIGN KEY (idTermo) REFERENCES Termo(idTermo) ON DELETE CASCADE,
+    FOREIGN KEY (idCand, idEmail) REFERENCES Email(idCand, idEmail) ON DELETE SET NULL
 );
 
 CREATE TABLE anexaCertidao (
@@ -193,3 +194,4 @@ CREATE TABLE mensagem_notificacao (
 
 CREATE TABLE Recomendacoes ();
 CREATE TABLE RepresentanteRS ();
+
