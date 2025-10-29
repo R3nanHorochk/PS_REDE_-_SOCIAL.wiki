@@ -1,5 +1,5 @@
 # 1) Diagrama de Classes de domínio revisado
-As revisões/alterações foram feitas do modelo de domínio da atividade 2:
+As revisões/alterações foram feitas do modelo de domínio da atividade parte 2:
 <br>Antes: https://github.com/R3nanHorochk/PS_REDE_-_SOCIAL/wiki/Parte-1-e-2#diagrama-de-classe-de-dom%C3%ADnio-para-caso-de-uso-solicita-afilia%C3%A7%C3%A3o   
 ## Caso uso 1: Solicita afiliação <br>
 <img width="1079" height="711" alt="image" src="https://github.com/user-attachments/assets/d29a3b4e-f22b-455e-b206-55a9d3811a5b" /><br>
