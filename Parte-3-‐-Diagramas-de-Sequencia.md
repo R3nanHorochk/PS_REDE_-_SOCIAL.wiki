@@ -7,11 +7,11 @@ Autor: Renan
 
 # Diagrama de classe de projeto para o caso de uso 1: Solicitação de afiliação.
 <img width="867" height="770" alt="image" src="https://github.com/user-attachments/assets/0ed2dc1d-e495-4804-aa44-c1f256b966ee" />
-Data de finalização: 25/10/2025 <br>
+<br> Data de finalização: 25/10/2025 <br>
 <br>Autor: Alef <br>
 
 # Diagrama de sequência para o Caso de Uso 2: Aprova Afiliação
-<img width="1350" height="487" alt="image" src="https://github.com/user-attachments/assets/9e4abb5b-056e-4d9a-8d7a-ce7884a602f3" />
+<img width="1773" height="581" alt="image" src="https://github.com/user-attachments/assets/4478e48e-b0ed-4a7c-81d3-6dc65d5447ca" />
 Diagrama de sequência para o fluxo de ação do representante R+S analisando, aprovando ou não candidatos na plataforma.<br>
 Data de finalização: 25/10/2025 <br>
 Autor: Alef <br>
