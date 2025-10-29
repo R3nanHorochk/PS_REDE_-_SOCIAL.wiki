@@ -1,7 +1,11 @@
 # 1) Diagrama de Classes de domínio revisado
 ## Caso uso 1: Solicita afiliação <br>
-<img width="1079" height="711" alt="image" src="https://github.com/user-attachments/assets/d29a3b4e-f22b-455e-b206-55a9d3811a5b" />
+<img width="1079" height="711" alt="image" src="https://github.com/user-attachments/assets/d29a3b4e-f22b-455e-b206-55a9d3811a5b" /><br>
+
+
 ## Caso uso 2: Aprova afiliação <br>
+<img width="1108" height="732" alt="image" src="https://github.com/user-attachments/assets/8300ae8b-b902-4416-8ed9-f055a1b4ecb2" />
+
 
 # 2) Modelo entidade relacionamento originado do Mapeamento de Objetos para o Modelo Relacional
 
