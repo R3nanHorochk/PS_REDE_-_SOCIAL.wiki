@@ -17,186 +17,179 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 
 # 3) Script de Construção do Banco de dados correspondente ao MER
 ````
-/* Lógico_1: */
-
-CREATE TABLE perfil (
-    nomeCompleto string,
-    profissao string,
-    nacionalidade string,
-    idPerfil INT,
-    idCandidato INT,
-    fk_Entidade_idCandidato INT,
-    PRIMARY KEY (idPerfil, idCandidato)
-);
-
-CREATE TABLE itemAceite (
-    idItemAceite int PRIMARY KEY,
-    descricao string,
-    fk_AceiteTermo_idCandidato INT,
-    fk_AceiteTermo_idAceite INT
-);
-
-CREATE TABLE habilidade (
-    habilidade string,
-    idCandidato INT,
-    idHabilidade INT,
-    fk_Entidade_idCandidato INT,
-    PRIMARY KEY (idCandidato, idHabilidade)
-);
-
-CREATE TABLE interesse (
-    Interesse string,
-    idCandidato INT,
-    idInteresse INT,
-    fk_Entidade_idCandidato INT,
-    PRIMARY KEY (idCandidato, idInteresse)
-);
-
-CREATE TABLE endereco (
-    Local string,
-    idCandidato INT,
-    idEndereco INT,
-    fk_Entidade_idCandidato INT,
-    PRIMARY KEY (idCandidato, idEndereco)
-);
-
-CREATE TABLE Email (
-    email string,
-    idCandidato INT,
-    idEmail INT,
-    fk_Entidade_idCandidato INT,
-    PRIMARY KEY (idCandidato, idEmail)
-);
-
-CREATE TABLE validacao (
-    status boolean
-);
-
-CREATE TABLE mensagem_notificacao (
-    dataHora date,
-    Conteudo string,
-    StatusEnvio boolean
-);
-
 CREATE TABLE Entidade (
-    idCandidato INT PRIMARY KEY,
+    idCand INT PRIMARY KEY,
     Entidade_TIPO INT
 );
 
+CREATE TABLE perfil ( 
+    idPerfil INT,
+    idCand INT,
+    nomeComp STRING,
+    profissao STRING,
+    pais STRING,
+    PRIMARY KEY (idPerfil, idCand),
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE
+);
+
+CREATE TABLE habilidade (
+    idHabi INT,
+    idCand INT,
+    habilidade STRING,
+    PRIMARY KEY (idCand, idHabi),
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE
+);
+
+CREATE TABLE interesse (
+    idInte INT,
+    idCand INT,
+    Interesse STRING,
+    PRIMARY KEY (idCand, idInte),
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE
+);
+
+CREATE TABLE endereco (
+    idEndereco INT,
+    idCand INT,
+    Local STRING,
+    PRIMARY KEY (idCand, idEndereco),
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE RESTRICT
+);
+
+CREATE TABLE Email (
+    idEmail INT,
+    idCand INT,
+    email STRING,
+    PRIMARY KEY (idCand, idEmail),
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE
+);
+
 CREATE TABLE AceiteTermo (
-    idCandidato INT,
     idAceite INT,
-    fk_Entidade_idCandidato INT,
-    PRIMARY KEY (idCandidato, idAceite)
+    idCand INT,
+    PRIMARY KEY (idCand, idAceite),
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE
+);
+
+CREATE TABLE itemAceite (
+    idItemAceite INT PRIMARY KEY,
+    descricao STRING,
+    idCand INT,
+    idAceite INT,
+    FOREIGN KEY (idCand, idAceite) REFERENCES AceiteTermo(idCand, idAceite) ON DELETE SET NULL
 );
 
 CREATE TABLE Termo (
-    idTermo int PRIMARY KEY,
-    fk_Entidade_idCandidato INT
+    idTermo INT PRIMARY KEY,
+    idCand INT,
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE RESTRICT
 );
 
 CREATE TABLE ItemTermo (
-    idItemTermo int PRIMARY KEY,
-    descricao string,
-    fk_Termo_idTermo int
+    idItemTermo INT PRIMARY KEY,
+    descricao STRING,
+    idTermo INT,
+    FOREIGN KEY (idTermo) REFERENCES Termo(idTermo) ON DELETE SET NULL
 );
 
 CREATE TABLE Afiliacao (
-    idAfiliacao int PRIMARY KEY,
-    fk_Entidade_idCandidato INT,
-    fk_AceiteTermo_idCandidato INT,
-    fk_AceiteTermo_idAceite INT,
-    fk_Termo_idTermo int
+    idAfiliacao INT PRIMARY KEY,
+    idCand INT,
+    idAceite INT,
+    idTermo INT,
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE CASCADE,
+    FOREIGN KEY (idCand, idAceite) REFERENCES AceiteTermo(idCand, idAceite) ON DELETE CASCADE,
+    FOREIGN KEY (idTermo) REFERENCES Termo(idTermo) ON DELETE CASCADE
 );
 
 CREATE TABLE anexaCertidao (
-    fk_Entidade_idCandidato INT
+    idCand INT,
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE SET NULL
 );
 
 CREATE TABLE recebe (
-    fk_Entidade_idCandidato INT
-);
-
-CREATE TABLE faz (
+    idCand INT,
+    FOREIGN KEY (idCand) REFERENCES Entidade(idCand) ON DELETE SET NULL
 );
 
 CREATE TABLE realiza (
-    fk_Email_idCandidato INT,
-    fk_Email_idEmail INT
+    idCand INT,
+    idEmail INT,
+    FOREIGN KEY (idCand, idEmail) REFERENCES Email(idCand, idEmail) ON DELETE SET NULL
 );
- 
-ALTER TABLE perfil ADD CONSTRAINT FK_perfil_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE CASCADE;
- 
-ALTER TABLE itemAceite ADD CONSTRAINT FK_itemAceite_2
-    FOREIGN KEY (fk_AceiteTermo_idCandidato, fk_AceiteTermo_idAceite)
-    REFERENCES AceiteTermo (idCandidato, idAceite)
-    ON DELETE SET NULL;
- 
-ALTER TABLE habilidade ADD CONSTRAINT FK_habilidade_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE CASCADE;
- 
-ALTER TABLE interesse ADD CONSTRAINT FK_interesse_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE CASCADE;
- 
-ALTER TABLE endereco ADD CONSTRAINT FK_endereco_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE RESTRICT;
- 
-ALTER TABLE Email ADD CONSTRAINT FK_Email_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE CASCADE;
- 
-ALTER TABLE AceiteTermo ADD CONSTRAINT FK_AceiteTermo_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE CASCADE;
- 
-ALTER TABLE Termo ADD CONSTRAINT FK_Termo_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE RESTRICT;
- 
-ALTER TABLE ItemTermo ADD CONSTRAINT FK_ItemTermo_2
-    FOREIGN KEY (fk_Termo_idTermo)
-    REFERENCES Termo (idTermo)
-    ON DELETE SET NULL;
- 
-ALTER TABLE Afiliacao ADD CONSTRAINT FK_Afiliacao_2
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE CASCADE;
- 
-ALTER TABLE Afiliacao ADD CONSTRAINT FK_Afiliacao_3
-    FOREIGN KEY (fk_AceiteTermo_idCandidato, fk_AceiteTermo_idAceite)
-    REFERENCES AceiteTermo (idCandidato, idAceite)
-    ON DELETE CASCADE;
- 
-ALTER TABLE Afiliacao ADD CONSTRAINT FK_Afiliacao_4
-    FOREIGN KEY (fk_Termo_idTermo)
-    REFERENCES Termo (idTermo)
-    ON DELETE CASCADE;
- 
-ALTER TABLE anexaCertidao ADD CONSTRAINT FK_anexaCertidao_1
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE SET NULL;
- 
-ALTER TABLE recebe ADD CONSTRAINT FK_recebe_1
-    FOREIGN KEY (fk_Entidade_idCandidato)
-    REFERENCES Entidade (idCandidato)
-    ON DELETE SET NULL;
- 
-ALTER TABLE realiza ADD CONSTRAINT FK_realiza_1
-    FOREIGN KEY (fk_Email_idCandidato, fk_Email_idEmail)
-    REFERENCES Email (idCandidato, idEmail)
-    ON DELETE SET NULL;
-````
+
+CREATE TABLE ong (
+    idOng INT PRIMARY KEY,
+    endereco STRING,
+    email STRING,
+    telefone STRING,
+    responsavel STRING
+);
+
+CREATE TABLE campanhas (
+    IdCampanha INT PRIMARY KEY,
+    Data DATE,
+    Local STRING
+);
+
+CREATE TABLE Realizam (
+    idCampanha INT,
+    idOng INT,
+    FOREIGN KEY (idCampanha) REFERENCES campanhas(IdCampanha) ON DELETE RESTRICT,
+    FOREIGN KEY (idOng) REFERENCES ong(idOng) ON DELETE RESTRICT
+);
+
+CREATE TABLE vagas (
+    idVaga INT PRIMARY KEY,
+    Descricao STRING
+);
+
+CREATE TABLE perfilVaga (
+    idVaga INT,
+    idPerfilVaga INT,
+    perfil STRING,
+    PRIMARY KEY (idVaga, idPerfilVaga)
+);
+
+CREATE TABLE recomendados (
+    idVaga INT,
+    idPerfilVaga INT,
+    FOREIGN KEY (idVaga, idPerfilVaga) REFERENCES perfilVaga(idVaga, idPerfilVaga) ON DELETE RESTRICT
+);
+
+CREATE TABLE geram (
+    idCampanha INT,
+    idVaga INT,
+    FOREIGN KEY (idCampanha) REFERENCES campanhas(IdCampanha) ON DELETE RESTRICT,
+    FOREIGN KEY (idVaga) REFERENCES vagas(idVaga) ON DELETE RESTRICT
+);
+
+CREATE TABLE possuem (
+    idVaga INT,
+    idPerfilVaga INT,
+    FOREIGN KEY (idVaga, idPerfilVaga) REFERENCES perfilVaga(idVaga, idPerfilVaga) ON DELETE RESTRICT,
+    FOREIGN KEY (idVaga) REFERENCES vagas(idVaga) ON DELETE RESTRICT
+);
+
+CREATE TABLE recomenda (
+    idAfiliacao INT,
+    FOREIGN KEY (idAfiliacao) REFERENCES Afiliacao(idAfiliacao) ON DELETE SET NULL
+);
+
+CREATE TABLE Aprova (
+    idAfiliacao INT,
+    FOREIGN KEY (idAfiliacao) REFERENCES Afiliacao(idAfiliacao) ON DELETE SET NULL
+);
+
+CREATE TABLE validacao (
+    status BOOLEAN
+);
+
+CREATE TABLE mensagem_notificacao (
+    dataH DATE,
+    Conteudo STRING,
+    StatusEnvio BOOLEAN
+);
+
+CREATE TABLE Recomendacoes ();
+CREATE TABLE RepresentanteRS ();
