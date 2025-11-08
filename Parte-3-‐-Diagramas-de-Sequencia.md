@@ -6,7 +6,7 @@ Data de finalização: 25/10/2025 <br>
 Autor: Renan
 
 # Diagrama de classe de projeto para o caso de uso 1: Solicitação de afiliação.
-![Template de Diagrama de Sequência UML](https://github.com/user-attachments/assets/0f54e1ee-f4d0-4a77-a3d0-ca0d529846ba)
+<img width="867" height="770" alt="image" src="https://github.com/user-attachments/assets/0ed2dc1d-e495-4804-aa44-c1f256b966ee" />
 <br> Data de finalização: 25/10/2025 <br>
 <br>Autor: Alef <br>
 
