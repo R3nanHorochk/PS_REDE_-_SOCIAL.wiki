@@ -4,8 +4,11 @@
 <details>
 <summary> Diagrama Separado </summary>
 
-![Template de Diagrama de Sequência UML (1)](https://github.com/user-attachments/assets/daf3eb58-7871-43a4-a83f-a7f73c454833)
-![Template de Diagrama de Sequência UML (2)](https://github.com/user-attachments/assets/d346be34-6bbe-4a88-8b80-d55455106222)
+![Template de Diagrama de Sequência UML (3)](https://github.com/user-attachments/assets/17e72a6c-30c9-439a-9aff-58a0baeecfb5)
+![Template de Diagrama de Sequência UML (4)](https://github.com/user-attachments/assets/8eff6d3d-2d29-4b6c-96db-11950e8ad48b)
+![Template de Diagrama de Sequência UML (5)](https://github.com/user-attachments/assets/667d48f6-16e8-4cbf-aa6b-8d05607e678e)
+![Template de Diagrama de Sequência UML (6)](https://github.com/user-attachments/assets/aa41c078-b5fd-40d6-a29d-60a4e499fffa)
+
 </details>
 O diagrama de sequência representa o fluxo  entre os participantes do processo de Solicitação de Afiliação na plataforma Rede Mais Social. <br>
 Data de finalização: 25/10/2025 <br>
