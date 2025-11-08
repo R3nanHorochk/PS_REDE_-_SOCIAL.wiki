@@ -6,7 +6,8 @@
 
 O diagrama de sequência representa o fluxo  entre os participantes do processo de Solicitação de Afiliação na plataforma Rede Mais Social. <br>
 Data de finalização: 25/10/2025 <br>
-Autor: Renan
+Link do diagrama: https://miro.com/app/board/uXjVJ0qApuk=/?share_link_id=106169925418
+Autor: Renan Horochk de Andrade
 
 # Diagrama de classe de projeto para o caso de uso 1: Solicitação de afiliação.
 <img width="867" height="770" alt="image" src="https://github.com/user-attachments/assets/0ed2dc1d-e495-4804-aa44-c1f256b966ee" />
