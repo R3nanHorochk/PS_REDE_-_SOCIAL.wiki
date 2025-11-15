@@ -8,12 +8,13 @@
 
 
 O diagrama de sequência representa o fluxo  entre os participantes do processo de Solicitação de Afiliação na plataforma Rede Mais Social. <br>
-Data de finalização: 25/10/2025 <br>
+Data de finalização: 13/11/2025 <br>
 Autor: Renan Horochk de Andrade
 
 # Diagrama de classe de projeto para o caso de uso 1: Solicitação de afiliação.
-<img width="867" height="770" alt="image" src="https://github.com/user-attachments/assets/0ed2dc1d-e495-4804-aa44-c1f256b966ee" />
-<br> Data de finalização: 25/10/2025 <br>
+![Fluxograma (2)](https://github.com/user-attachments/assets/7b50087c-2e7e-48ea-a10f-d42e20f0d870)
+
+<br> Data de finalização: 13/11/2025 <br>
 <br>Autor: Renan Horochk de Andrade<br>
 
 # Diagrama de sequência para o Caso de Uso 2: Aprova Afiliação
