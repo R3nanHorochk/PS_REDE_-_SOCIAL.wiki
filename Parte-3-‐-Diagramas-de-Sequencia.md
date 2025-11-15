@@ -12,7 +12,7 @@ Data de finalização: 13/11/2025 <br>
 Autor: Renan Horochk de Andrade
 
 # Diagrama de classe de projeto para o caso de uso 1: Solicitação de afiliação.
-![Fluxograma (2)](https://github.com/user-attachments/assets/7b50087c-2e7e-48ea-a10f-d42e20f0d870)
+![Fluxograma (3)](https://github.com/user-attachments/assets/ccc5537a-929b-4823-bd14-55530e427ae0)
 
 <br> Data de finalização: 13/11/2025 <br>
 <br>Autor: Renan Horochk de Andrade<br>
