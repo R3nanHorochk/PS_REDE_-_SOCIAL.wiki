@@ -23,6 +23,5 @@ Autor: Renan Horochk de Andrade
 Autor: Alef <br>
 
 # Diagrama de classe de projeto para o caso de uso 2: Aprova a afiliação.
-<img width="1080" height="802" alt="image" src="https://github.com/user-attachments/assets/c1c86c93-3faf-43db-a7a7-3fb94190f497" />
-<br>Data de finalização: 11/11/2025 <br>
+<img width="1128" height="858" alt="image" src="https://github.com/user-attachments/assets/896e3b7a-220a-4452-89a6-90966d88d798" /><br>Data de finalização: 11/11/2025 <br>
 Autor: Alef <br>
