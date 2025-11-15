@@ -18,9 +18,8 @@ Autor: Renan Horochk de Andrade
 <br>Autor: Renan Horochk de Andrade<br>
 
 # Diagrama de sequência para o Caso de Uso 2: Aprova Afiliação
-<img width="1773" height="581" alt="image" src="https://github.com/user-attachments/assets/4478e48e-b0ed-4a7c-81d3-6dc65d5447ca" />
-Diagrama de sequência para o fluxo de ação do representante R+S analisando, aprovando ou não candidatos na plataforma.<br>
-Data de finalização: 25/10/2025 <br>
+<img width="1642" height="608" alt="image" src="https://github.com/user-attachments/assets/cf977b54-9c18-438e-9c0b-42d29ad44315" />
+<br>Data de finalização: 11/11/2025 <br>
 Autor: Alef <br>
 
 # Diagrama de classe de projeto para o caso de uso 2: Aprova a afiliação.
