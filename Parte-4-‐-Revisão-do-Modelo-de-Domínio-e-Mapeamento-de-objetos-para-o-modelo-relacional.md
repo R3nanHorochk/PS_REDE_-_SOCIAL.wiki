@@ -2,7 +2,8 @@
 As revisões/alterações foram feitas do modelo de domínio da atividade parte 2.
 <br>Antes: https://github.com/R3nanHorochk/PS_REDE_-_SOCIAL/wiki/Parte-1-e-2#diagrama-de-classe-de-dom%C3%ADnio-para-caso-de-uso-solicita-afilia%C3%A7%C3%A3o   
 ## Caso uso 1: Solicita afiliação <br>
-![Fluxograma (3)](https://github.com/user-attachments/assets/ccc5537a-929b-4823-bd14-55530e427ae0)
+
+![Fluxograma (4)](https://github.com/user-attachments/assets/5ab949c1-da7b-420e-9c35-e1be778f4212)
 
 
 ## Caso uso 2: Aprova afiliação <br>
