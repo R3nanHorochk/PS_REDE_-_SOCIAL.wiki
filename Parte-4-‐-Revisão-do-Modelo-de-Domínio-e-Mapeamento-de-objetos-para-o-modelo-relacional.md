@@ -19,7 +19,8 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 
 <h1>Caso de Solicita Afiliação</h1>
 
-<img width="2387" height="1073" alt="Conceitual_1" src="https://github.com/user-attachments/assets/bbff1260-262c-4a85-aa75-b03d7e1bb0f6" />
+<img width="2387" height="1073" alt="adf" src="https://github.com/user-attachments/assets/9f2040b9-77ee-4f52-a17a-9a7bbf22efc2" />
+
 
 
 <h1>Ambos Casos</h1>
