@@ -30,8 +30,9 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 # 3) Script de Construção do Banco de dados correspondente ao MER
 
 <h1>Caso de Solicita Afiliação</h1>
+
 ````
-/* Lógico_2: */
+
 
 CREATE TABLE habilidade (
     idHabi INT,
@@ -272,10 +273,14 @@ ALTER TABLE aceita ADD CONSTRAINT FK_aceita_2
     FOREIGN KEY (fk_itemAceite_idItemAceite, fk_itemAceite_idAceite, fk_itemAceite_idItemTermo)
     REFERENCES itemAceite (idItemAceite, idAceite, idItemTermo)
     ON DELETE SET NULL;
+
 ````
+
 ---------------------------
 <h1>Ambos Casos</h1>
+
 ````
+
 CREATE TABLE Entidade (
     idCand INT PRIMARY KEY,
     Entidade_TIPO INT
@@ -458,5 +463,5 @@ CREATE TABLE mensagem_notificacao (
 CREATE TABLE Recomendacoes ();
 CREATE TABLE RepresentanteRS ();
 
-
+````
 
