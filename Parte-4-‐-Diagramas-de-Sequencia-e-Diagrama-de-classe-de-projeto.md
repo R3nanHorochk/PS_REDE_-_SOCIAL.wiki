@@ -2,7 +2,9 @@
 # Diagrama de sequência para o Caso de Uso 1: Solicitar Afiliação
 
 
-<img width="2000" height="1000" alt="Diagrama de sequência básico (9)" src="https://github.com/user-attachments/assets/990d89d2-fcce-4b1e-9d1e-30e83227c111" />
+
+![Diagrama de sequência básico](https://github.com/user-attachments/assets/303e936b-5f11-4893-808e-c18f4e84791a)
+
 
 
 
@@ -12,7 +14,8 @@ Autor: Renan Horochk de Andrade
 
 # Diagrama de classe de projeto para o caso de uso 1: Solicitação de afiliação.
 
-![Fluxograma (6)](https://github.com/user-attachments/assets/46b7f759-5886-47d1-8d64-2ebfbb705521)
+![Fluxograma (8)](https://github.com/user-attachments/assets/13123ada-cc38-4c78-9a18-4e5df3d8404a)
+assets/46b7f759-5886-47d1-8d64-2ebfbb705521)
 
 
 <br> Data de finalização: 13/11/2025 <br>
