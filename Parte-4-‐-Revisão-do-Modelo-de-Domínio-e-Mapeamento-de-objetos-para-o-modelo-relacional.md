@@ -3,17 +3,13 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 <br>Antes: https://github.com/R3nanHorochk/PS_REDE_-_SOCIAL/wiki/Parte-1-e-2#diagrama-de-classe-de-dom%C3%ADnio-para-caso-de-uso-solicita-afilia%C3%A7%C3%A3o   
 ## Caso uso 1: Solicita afiliação <br>
 
-![Fluxograma (5)](https://github.com/user-attachments/assets/09ad245c-0f21-41a6-9be4-2ec64eff90c0)
-
+<img width="1178" height="928" alt="image" src="https://github.com/user-attachments/assets/dc1ba843-b39c-4aca-acf8-d71c1f319f61" />
 
 
 
 ## Caso uso 2: Aprova afiliação <br>
-<img width="1080" height="802" alt="image" src="https://github.com/user-attachments/assets/c7662e6f-e852-4d58-98a9-1f2541e36388" />
-
-## Diagramas de ambos casos unidos: <br>
-<img width="1705" height="720" alt="image" src="https://github.com/user-attachments/assets/1b2c742f-a2e0-41dd-a48f-deba414db569" />
-
+<img width="1192" height="881" alt="image" src="https://github.com/user-attachments/assets/8c939863-07fc-42c6-b18a-c6b4ef164313" />## Diagramas de ambos casos unidos: <br>
+<img width="1642" height="722" alt="image" src="https://github.com/user-attachments/assets/219dc402-1fc8-4175-9295-1742a1055dd2" />
 
 ## 2) Modelo entidade relacionamento originado do Mapeamento de Objetos para o Modelo Relacional
 
