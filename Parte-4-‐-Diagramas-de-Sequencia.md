@@ -1,4 +1,4 @@
-# ATIVIDADE PARTE N2 PRJ2
+### Bimestre 2
 # Diagrama de sequência para o Caso de Uso 1: Solicitar Afiliação
 
 
