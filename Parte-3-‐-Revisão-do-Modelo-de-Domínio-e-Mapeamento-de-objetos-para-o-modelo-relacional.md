@@ -8,10 +8,12 @@ As revisões/alterações foram feitas do modelo de domínio da atividade parte 
 
 
 ## Caso uso 2: Aprova afiliação <br>
-<img width="1192" height="881" alt="image" src="https://github.com/user-attachments/assets/8c939863-07fc-42c6-b18a-c6b4ef164313" />## Diagramas de ambos casos unidos: <br>
+<img width="1192" height="881" alt="image" src="https://github.com/user-attachments/assets/8c939863-07fc-42c6-b18a-c6b4ef164313" />
+
+## Diagramas de ambos casos unidos: <br>
 <img width="1642" height="722" alt="image" src="https://github.com/user-attachments/assets/219dc402-1fc8-4175-9295-1742a1055dd2" />
 
-## 2) Modelo entidade relacionamento originado do Mapeamento de Objetos para o Modelo Relacional
+# 2) Modelo entidade relacionamento originado do Mapeamento de Objetos para o Modelo Relacional
 
 <h1>Caso de Solicita Afiliação</h1>
 
